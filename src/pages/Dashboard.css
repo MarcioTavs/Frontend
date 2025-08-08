@@ -1,0 +1,45 @@
+.dashboard-container {
+  display: flex;
+  flex-direction: row; /* Changed from column to row */
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* This section is now unnecessary since we're using row direction
+.main-content-area {
+  display: flex;
+  flex-grow: 1;
+  overflow: hidden;
+} */
+
+.dashboard-sidebar {
+  width: 250px; /* Adjust width as needed */
+  background-color: #f8f9fa;
+  border-right: 1px solid #e0e0e0;
+  overflow-y: auto;
+  flex-shrink: 0; /* Prevents sidebar from shrinking */
+}
+
+.dashboard-main-content {
+  flex-grow: 1;
+  overflow-y: auto;
+  background-color: #f4f4f4;
+  padding: 24px;
+}
+
+.content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-overview {
+  display: grid;
+  gap: 20px;
+}
+
+.dashboard-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}

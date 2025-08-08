@@ -1,0 +1,76 @@
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    width: 240px;
+    height: 100vh;
+    background-color: #f8f9fa;
+    transition: width 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow-x: hidden;
+  }
+  
+  .sidebar-collapsed {
+    width: 70px;
+  }
+  
+  .sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    flex-grow: 1;
+  }
+  
+  .menu-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .menu-item:hover {
+    background-color: #e9ecef;
+  }
+  
+  .menu-text {
+    font-size: 16px;
+    color: #343a40;
+    margin-left: 10px;
+    white-space: nowrap;
+  }
+  
+  
+  .settings-container {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .settings-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  
+  .dropdown-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #6c757d;
+  }
+  
+  .settings-dropdown {
+    display: flex;
+    flex-direction: column;
+    background-color: #f1f3f5;
+  }
+  
+  .dropdown-item {
+    padding: 10px 20px 10px 35px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .dropdown-item:hover {
+    background-color: #e9ecef;
+  }

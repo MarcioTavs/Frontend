@@ -1,0 +1,72 @@
+.activation-bg {
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.activation-modal {
+  background: #636262;
+  color: #eee;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px #000c;
+  min-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.activation-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.activation-description {
+  color: #bbb;
+  font-size: 0.95rem;
+}
+
+.activation-input {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #757373;
+  color: #fff;
+  outline: none;
+}
+
+.activation-input:focus {
+  border-color: #f06e04;
+}
+
+.activation-btn {
+  background: #f06e04;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.13s;
+}
+
+.activation-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.activation-msg {
+  margin-top: 12px;
+  color: #ea5555;
+  font-size: 0.98rem;
+  text-align: center;
+}
+
+.activation-msg.success {
+  color: #f06e04;
+}
